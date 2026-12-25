@@ -2,7 +2,7 @@
 
 Ex-Acer **mobile phone firmware R&D engineer** (C / C++ / Java), now building **local-first merchant & developer tools**, **MIT open-source utilities**, **Pay-Per-Event Apify Actors (MCP-ready for AI Agents)**, and **Web3 / on-chain data tools**.
 
-- **Flagship AI-Agent & Merchant Platform:** [marginlumen.com](https://marginlumen.com/) ([llms.txt](https://marginlumen.com/llms.txt) · [agent.json](https://marginlumen.com/.well-known/agent.json) · [openapi.json](https://marginlumen.com/openapi.json) · [US/EU Tariff & CPSC Calculator](https://marginlumen.com/tariff-calculator/))
+- **Flagship AI-Agent & Merchant Platform:** [marginlumen.com](https://marginlumen.com/) ([llms.txt](https://marginlumen.com/llms.txt) · [agent.json](https://marginlumen.com/.well-known/agent.json) · [openapi.json](https://marginlumen.com/openapi.json) · [Fixed-Price Services ($79/$99/$149)](https://marginlumen.com/services/) · [US/EU Tariff & CPSC Calculator](https://marginlumen.com/tariff-calculator/))
 - **X:** [@0xnut6](https://x.com/0xnut6) · **Apify:** [apify.com/0xnut6](https://apify.com/0xnut6) · **Official Gumroad Store:** [nutty230.gumroad.com](https://nutty230.gumroad.com/)
 
 🌏 Open to remote work & technical collaborations.
@@ -14,6 +14,7 @@ Ex-Acer **mobile phone firmware R&D engineer** (C / C++ / Java), now building **
 **[marginlumen.com](https://marginlumen.com/)** — Agent-first security posture auditing, e-commerce compliance, and cross-border margin intelligence with deterministic JSON schemas and pay-per-event execution.
 
 - **Machine-Readable Discovery:** [`/llms.txt`](https://marginlumen.com/llms.txt) · [`/.well-known/agent.json`](https://marginlumen.com/.well-known/agent.json) · [`/openapi.json`](https://marginlumen.com/openapi.json)
+- **Done-For-You Fixed-Price Services (24–48h, Pay After Scope Confirmation):** [marginlumen.com/services/](https://marginlumen.com/services/) — **$79** n8n Workflow Fix / 2-App Setup · **$99** 1,000-Lead Email DNS/MX/SPF/DMARC Hygiene Audit · **$149** Shopify True Net Margin + 3-Competitor Pricing Snapshot.
 - **Live Execution Today:** Routes through our 5 public Pay-Per-Event Apify Actors below (with direct `/api/v1/*` Cloudflare Worker endpoints rolling out).
 
 ---
