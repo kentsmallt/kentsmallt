@@ -9,6 +9,16 @@ I also run [@0xnut6](https://x.com/0xnut6) on X, where I publish crypto and on-c
 
 ---
 
+## Live tools, templates & products
+
+Alongside the Web3 research projects below, I build local-first security and profit tools, plus Pay-Per-Event automation Actors. These are the official links under my name:
+
+- **Free browser tools (MIT, no login):** [AI & Creator Micro-Tools Hub](https://kentsmallt.github.io/ai-creator-tools/) · [DevSecOps & AI Agent Kits](https://kentsmallt.github.io/devsecops-kits/)
+- **Free n8n automation pack:** [apify-n8n-templates](https://github.com/kentsmallt/apify-n8n-templates) · [docs](https://kentsmallt.github.io/apify-n8n-templates/)
+- **Open-source projects:** [mcp-seal](https://github.com/kentsmallt/mcp-seal) (verifiable MCP tool-poisoning audits) · [signbridge-studio](https://github.com/kentsmallt/signbridge-studio) · [ai-creator-tools](https://github.com/kentsmallt/ai-creator-tools)
+- **Pay-Per-Event Actors on Apify (`0xnut6`):** [apify.com/0xnut6](https://apify.com/0xnut6)
+- **Offline Pro kits on Gumroad:** [nutty230.gumroad.com](https://nutty230.gumroad.com/) (my official storefront; one-time purchase)
+
 ## What I build
 
 | Project | What it does | Status |
@@ -37,6 +47,9 @@ Shipping open tools for Hyperliquid / Entropy market-making research (paper-firs
 ## Find me
 
 - X: [@0xnut6](https://x.com/0xnut6)
+- GitHub: [kentsmallt](https://github.com/kentsmallt)
+- Apify: [0xnut6](https://apify.com/0xnut6)
+- Gumroad: [nutty230.gumroad.com](https://nutty230.gumroad.com/)
 - Email: 0xnut6+github@mail.grokbot.com
 
 ---
