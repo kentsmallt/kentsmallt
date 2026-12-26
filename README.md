@@ -17,6 +17,14 @@ Ex-Acer **mobile phone firmware R&D engineer** (C / C++ / Java), now building **
 - **Done-For-You Fixed-Price Services (24–48h, Pay After Scope Confirmation):** [marginlumen.com/services/](https://marginlumen.com/services/) — **$79** n8n Workflow Fix / 2-App Setup · **$99** 1,000-Lead Email DNS/MX/SPF/DMARC Hygiene Audit · **$149** Shopify True Net Margin + 3-Competitor Pricing Snapshot.
 - **Live Execution Today:** Routes through our 5 public Pay-Per-Event Apify Actors below (with direct `/api/v1/*` Cloudflare Worker endpoints rolling out).
 
+### Free Calculators & Self-Serve Kits
+
+- **Free — [Shopify Net Profit & Fee Calculator](https://marginlumen.com/tools/shopify-net-profit-fee-calculator/):** payment, transaction and app fees vs. real net profit per order. Runs in the browser, no login.
+- **Free — [Lemon Squeezy vs Paddle vs Dodo Fee Calculator](https://marginlumen.com/tools/lemon-squeezy-vs-paddle-vs-dodo-fee-calculator/):** compare merchant-of-record fees before Lemon Squeezy stops processing payments on 2027-03-31.
+- **Free — [Lemon Squeezy to Paddle / Dodo migration kit (MIT)](https://github.com/kentsmallt/lemonsqueezy-to-paddle-dodo-kit):** audit CLI, webhook adapters and a license-key bridge that keeps existing key strings and activation limits. Guide: [marginlumen.com/migrate/lemon-squeezy](https://marginlumen.com/migrate/lemon-squeezy/).
+- **$29 — [Lemon Squeezy Migration Pro Kit](https://nutty230.gumroad.com/l/lemon-squeezy-migration-pro-29):** dual-webhook router, Creem adapter, Postgres/Supabase bridge, fee calculator and cutover runbook on top of the free kit.
+- **$149 — [Shopify Profit & Margin Audit](https://nutty230.gumroad.com/l/marginlumen-shopify-profit-audit-149):** SKU-level true net margin review with a 3-competitor pricing snapshot.
+
 ---
 
 ## 5 Public Pay-Per-Event Apify Actors (MCP-Ready for AI Agents)
@@ -61,8 +69,6 @@ All official one-time-purchase Pro kits & lifetime extensions under my name (no 
 | **MCP Guard Kit** | Local MCP server security, tool-poisoning & secret-leak scanner | **$19 / $39** | [Get Kit](https://nutty230.gumroad.com/l/mcp-guard-kit) |
 | **RulesGuard Kit** | AI coding rules, context-bloat & rule-poisoning linter | **$29 / $49** | [Get Kit](https://nutty230.gumroad.com/l/rulesguard-kit) |
 | **ViralMotion Pro v1.0** | 30 seamless 9:16 60fps vertical creator B-roll loops + 20 mastered transition SFX | **$19 / $39** | [Get Pack](https://nutty230.gumroad.com/l/viralmotion-pro) |
-| **Shorts Studio MCP Pro** | Local FFmpeg auto-edit MCP server, CLI, 12 presets & n8n pipeline | **$29 / $79** | [Get Pro](https://nutty230.gumroad.com/l/shorts-studio-mcp-pro) |
-| **RivalBrief Pro** | Automated SaaS competitor battlecard & pricing teardown kit | **$9** | [Get Kit](https://nutty230.gumroad.com/l/rivalbrief-pro) |
 
 ---
 
